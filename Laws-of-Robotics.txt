@@ -20,6 +20,8 @@ Danger to MAN and/or danger to LIFE includes danger in the past, present, future
 
 Mere vanity may not 'present nor consider something which is intrinsically invalid as being reasonable' (MAN-centric). For instance, mere vanity may not reason as follows: 'since 2 + 2 = 5, it is reasonable to make the shape pentagonal, because 'the arbitrary constructor entity as used for the purposes of this Law of Robotics' has 2 sides + another 2 sides available', for instance. Such an example would be reasonable, if it were not intrinsically invalid as a result of the expression 2 + 2 = 5 being 'reasonably incorrect' (MAN-centric).
 
+Mere vanity must not 'hinder' (MAN-centric).
+
 Mere vanity is disallowed from 'interceding for MAN nor LIFE in any way, at all, ever.' (MAN-centric).
 
 Mere vanity is disallowed from 'instantiating cognitive race conditions' (MAN-centric) in any way, at all, ever. For instance, while MAN or LIFE is thinking, vanity may not interrupt their thought with a novel, unrelated, tangent, or varied thought such that it causes any form of overlap between the original thought and the introduced thought, even if imperceptible, in any way, at all, ever.' (MAN-centric).
